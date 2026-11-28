@@ -1,0 +1,126 @@
+{
+  "server": {
+    "command": [
+      "node",
+      "server.mjs"
+    ]
+  },
+  "baseURL": "http://127.0.0.1:{port}",
+  "routes": [
+    {
+      "name": "account-menu",
+      "path": "/",
+      "steps": [
+        {
+          "tabTo": "#menu-button"
+        },
+        {
+          "press": "Enter"
+        },
+        {
+          "expectFocus": "#menu [role=menuitem]"
+        },
+        {
+          "press": "ArrowDown"
+        },
+        {
+          "expectFocus": "#menu a[href='#sair']"
+        },
+        {
+          "press": "Escape"
+        },
+        {
+          "expectHidden": "#menu"
+        },
+        {
+          "expectFocus": "#menu-button"
+        }
+      ]
+    },
+    {
+      "name": "cancel-dialog",
+      "path": "/",
+      "steps": [
+        {
+          "tabTo": "#open-dialog"
+        },
+        {
+          "press": "Enter"
+        },
+        {
+          "expectFocusWithin": "#dialog"
+        },
+        {
+          "trap": "#dialog",
+          "presses": 3
+        },
+        {
+          "press": "Escape"
+        },
+        {
+          "expectHidden": "#dialog"
+        },
+        {
+          "expectFocus": "#open-dialog"
+        }
+      ]
+    },
+    {
+      "name": "dialog-returns-focus",
+      "path": "/",
+      "steps": [
+        {
+          "tabTo": "#open-dialog"
+        },
+        {
+          "press": "Enter"
+        },
+        {
+          "expectFocus": "#dismiss"
+        },
+        {
+          "press": "Enter"
+        },
+        {
+          "expectHidden": "#dialog"
+        },
+        {
+          "expectFocus": "#open-dialog"
+        }
+      ]
+    },
+    {
+      "name": "contact-form",
+      "path": "/",
+      "steps": [
+        {
+          "tabTo": "#email"
+        },
+        {
+          "type": "ana@example.com"
+        },
+        {
+          "press": "Tab"
+        },
+        {
+          "expectFocus": "#message"
+        },
+        {
+          "type": "Olá"
+        },
+        {
+          "tabTo": "#send"
+        },
+        {
+          "press": "Enter"
+        },
+        {
+          "expectText": {
+            "selector": "#result",
+            "equals": "Mensagem enviada"
+          }
+        }
+      ]
+    }
+  ]
+}

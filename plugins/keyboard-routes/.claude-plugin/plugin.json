@@ -1,0 +1,9 @@
+{
+  "name": "keyboard-routes",
+  "version": "0.1.0",
+  "description": "Replay keyboard-only routes through menus, dialogs, and forms, and keep the focus trail that reproduces each regression.",
+  "author": {"name": "TraceForge Lab"},
+  "repository": "https://github.com/traceforge-lab/keyboard-routes",
+  "license": "MIT",
+  "keywords": ["accessibility", "a11y", "keyboard", "focus", "playwright", "wcag"]
+}

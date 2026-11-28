@@ -1,0 +1,13 @@
+{
+  "name": "traceforge-keyboard-routes",
+  "owner": {
+    "name": "TraceForge Lab"
+  },
+  "description": "Replay keyboard-only routes through menus, dialogs, and forms, and keep the focus trail that reproduces each regression.",
+  "plugins": [
+    {
+      "name": "keyboard-routes",
+      "source": "./plugins/keyboard-routes"
+    }
+  ]
+}

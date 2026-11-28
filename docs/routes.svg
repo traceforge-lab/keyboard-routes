@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="338" viewBox="0 0 760 338" role="img" aria-labelledby="t d">
+<title id="t">Keyboard-only routes on the accessible and the buggy page</title><desc id="d">account-menu: accessible page=✓ pass · 4 keys, buggy page=✓ pass · 4 keys; cancel-dialog: accessible page=✓ pass · 10 keys, buggy page=✗ focus escaped; dialog-returns-focus: accessible page=✓ pass · 4 keys, buggy page=✗ focus lost; contact-form: accessible page=✓ pass · 8 keys, buggy page=✓ pass · 8 keys</desc>
+
+<style>
+  .surface { fill: #ffffff; }
+  .ink { fill: #191919; }
+  .ink2 { fill: #666666; }
+  .grid { stroke: #e7e7e7; }
+  .axis { stroke: #c2c2c2; }
+  .s1 { fill: #257de0; stroke: #257de0; }
+  .s2 { fill: #f47230; stroke: #f47230; }
+  .good { fill: #0aac23; }
+  .bad { fill: #dc3c3d; }
+  .warn { fill: #fbb315; }
+  .muted { fill: #c2c2c2; }
+  .cell { fill: #f4f4f4; }
+  .ring { stroke: #ffffff; }
+  .on-fill { fill: #ffffff; }
+  .on-warn { fill: #0b0b0b; }
+  text { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  @media (prefers-color-scheme: dark) {
+    .surface { fill: #191919; }
+    .ink { fill: #efefef; }
+    .ink2 { fill: #9c9c9c; }
+    .grid { stroke: #303030; }
+    .axis { stroke: #474747; }
+    .s1 { fill: #338ced; stroke: #338ced; }
+    .s2 { fill: #e76624; stroke: #e76624; }
+    .muted { fill: #474747; }
+    .cell { fill: #262626; }
+    .ring { stroke: #191919; }
+  }
+</style>
+<rect class="surface" width="760" height="338" rx="8"/>
+<text x="24.0" y="34.0" class="ink" font-size="17" text-anchor="start" font-weight="600">Keyboard-only routes on the accessible and the buggy page</text>
+<text x="24.0" y="56.0" class="ink2" font-size="13" text-anchor="start" font-weight="400">The buggy page differs only in its dialog: no focus trap and no focus return on close.</text>
+<text x="319.0" y="82.0" class="ink2" font-size="12" text-anchor="middle" font-weight="600">accessible page</text>
+<text x="597.0" y="82.0" class="ink2" font-size="12" text-anchor="middle" font-weight="600">buggy page</text>
+<text x="168.0" y="131.0" class="ink" font-size="13" text-anchor="end" font-weight="400">account-menu</text>
+<rect class="good" x="181.0" y="109" width="276.0" height="36" rx="4"/>
+<text x="319.0" y="131.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✓ pass · 4 keys</text>
+<rect class="good" x="459.0" y="109" width="276.0" height="36" rx="4"/>
+<text x="597.0" y="131.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✓ pass · 4 keys</text>
+<text x="168.0" y="169.0" class="ink" font-size="13" text-anchor="end" font-weight="400">cancel-dialog</text>
+<rect class="good" x="181.0" y="147" width="276.0" height="36" rx="4"/>
+<text x="319.0" y="169.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✓ pass · 10 keys</text>
+<rect class="bad" x="459.0" y="147" width="276.0" height="36" rx="4"/>
+<text x="597.0" y="169.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ focus escaped</text>
+<text x="168.0" y="207.0" class="ink" font-size="13" text-anchor="end" font-weight="400">dialog-returns-focus</text>
+<rect class="good" x="181.0" y="185" width="276.0" height="36" rx="4"/>
+<text x="319.0" y="207.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✓ pass · 4 keys</text>
+<rect class="bad" x="459.0" y="185" width="276.0" height="36" rx="4"/>
+<text x="597.0" y="207.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✗ focus lost</text>
+<text x="168.0" y="245.0" class="ink" font-size="13" text-anchor="end" font-weight="400">contact-form</text>
+<rect class="good" x="181.0" y="223" width="276.0" height="36" rx="4"/>
+<text x="319.0" y="245.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✓ pass · 8 keys</text>
+<rect class="good" x="459.0" y="223" width="276.0" height="36" rx="4"/>
+<text x="597.0" y="245.0" class="on-fill" font-size="12" text-anchor="middle" font-weight="600">✓ pass · 8 keys</text>
+<rect class="good" x="24" y="280" width="12" height="12" rx="2"/>
+<text x="42.0" y="290.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">route completed by keyboard</text>
+<rect class="bad" x="243" y="280" width="12" height="12" rx="2"/>
+<text x="261.0" y="290.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">failure kind</text>
+<text x="24.0" y="324.0" class="ink2" font-size="12" text-anchor="start" font-weight="400">Both pages look and work the same with a mouse; only the keyboard routes tell them apart.</text>
+</svg>

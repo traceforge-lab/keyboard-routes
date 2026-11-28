@@ -1,4 +1,15 @@
-# KeyboardRoutes
+<!-- traceforge:header:start -->
+<p align="center"><img src=".github/assets/banner.svg" alt="KeyboardRoutes: Replays keyboard-only routes through menus, dialogs and forms, and keeps the focus trail that reproduces each regression." width="100%"></p>
+
+<p align="center">
+  <a href="https://github.com/traceforge-lab/keyboard-routes/actions/workflows/ci.yml"><img src="https://github.com/traceforge-lab/keyboard-routes/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="License: MIT"></a>
+  <img src="https://img.shields.io/badge/Node.js-20%2B-339933?logo=nodedotjs&logoColor=white" alt="Node.js 20+">
+  <a href="#install"><img src="https://img.shields.io/badge/Claude%20Code-plugin-D97757?logo=claude&logoColor=white" alt="Claude Code plugin"></a>
+</p>
+
+<p align="center"><a href="#how-it-works">How it works</a> · <a href="#install">Install</a> · <a href="#example">Example</a> · <a href="#routes">Routes</a> · <a href="#support">Support</a></p>
+<!-- traceforge:header:end -->
 
 A page can pass automated accessibility rules and still leave a keyboard user stuck in a modal, dropped on the page body after closing a dialog, or unable to reach the button that finishes a task. KeyboardRoutes replays tasks with Tab, Shift+Tab, Enter, Escape, and arrow keys only. It records every focus change and checks that the user reaches the goal, that dialogs keep focus while open, and that focus comes back when they close. Each failure comes with the key sequence that reproduces it and a screenshot.
 
@@ -119,4 +130,47 @@ The command prints the JSON report, writes `report.json` and a screenshot per fa
 
 `python docs/make_charts.py` reruns the example and rebuilds the figure in `docs/`. Run `npm test`. Browser tests are skipped when Playwright is not installed. Use `claude plugin validate .` to check the marketplace metadata.
 
-MIT licensed.
+<!-- traceforge:footer:start -->
+
+## Project layout
+
+| Path | Contents |
+| --- | --- |
+| [`.claude-plugin/`](.claude-plugin) | Claude Code marketplace manifest |
+| [`.github/`](.github) | CI workflows, issue and pull request templates |
+| [`bin/`](bin) | Command-line entry point |
+| [`docs/`](docs) | Guides, README figures and the script that rebuilds them |
+| [`examples/`](examples) | Runnable examples and fixtures used in this README |
+| [`plugins/keyboard-routes/`](plugins/keyboard-routes) | Claude Code plugin: manifest, skills, and its README |
+| [`src/`](src) | Library and command-line source |
+| [`test/`](test) | Test suite |
+| [`package.json`](package.json) | Node.js package metadata |
+
+## Support
+
+Questions, bugs and ideas are welcome in English or Portuguese.
+
+- 🐞 [Report a bug or request a feature](https://github.com/traceforge-lab/keyboard-routes/issues/new/choose)
+- 🤝 [Contributing guide](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md)
+- 🔒 [Security policy](SECURITY.md). Report vulnerabilities privately; never in a public issue.
+
+## More from TraceForge Lab
+
+| Project | What it does |
+| --- | --- |
+| [**LocaleFrame**](https://github.com/traceforge-lab/locale-frame) | Finds translated text that is clipped or overflows on screen and traces it back to its translation key. |
+| [**OfflineJourney**](https://github.com/traceforge-lab/offline-journey) | Replays a web journey that loses and recovers the network, and checks drafts, queues and server state at every step. |
+| [**ProofGate**](https://github.com/traceforge-lab/proof-gate) | Stops Claude Code from claiming tests pass or a bug is fixed unless a check ran after the last edit and succeeded. |
+| [**VerifyStamp**](https://github.com/traceforge-lab/verify-stamp) | Shows which verification results still apply to the code in your Git worktree, and marks the rest stale. |
+| [**SourceLedger**](https://github.com/traceforge-lab/source-ledger) | Keeps each claim tied to its source file, page and excerpt, and lists the claims to review when a source changes. |
+
+→ [All TraceForge Lab projects](https://github.com/traceforge-lab)
+
+## License
+
+Released under the [MIT](LICENSE) license.
+
+---
+
+<p align="center"><sub>Maintained by <a href="https://github.com/traceforge-lab">TraceForge Lab</a> · KeyboardRoutes</sub></p>
+<!-- traceforge:footer:end -->
